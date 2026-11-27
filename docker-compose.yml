@@ -1,0 +1,10 @@
+services:
+  vharness:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    environment:
+      VH_HOST: 0.0.0.0
+    volumes:
+      - ./data:/app/data   # database, Claude state, and all workspaces
+    restart: unless-stopped

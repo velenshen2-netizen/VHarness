@@ -1,0 +1,5 @@
+{
+  "name": "vharness",
+  "version": "0.1.0",
+  "description": "VHarness 平台共用的 skills，所有使用者的 agent 都會載入"
+}
